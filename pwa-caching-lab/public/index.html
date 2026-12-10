@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevPulse — PWA и стратегии кэширования</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#1f1f1f" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/icons/icon-192.png" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>DevPulse</h1>
+        <p class="subtitle">PWA, Service Worker и стратегии кэширования</p>
+      </div>
+      <span id="network-badge" class="badge">Проверка сети...</span>
+    </header>
+
+    <div class="controls">
+      <button id="refresh-btn" class="secondary" type="button">Обновить данные</button>
+      <button id="install-btn" type="button" hidden>Установить приложение</button>
+    </div>
+
+    <div id="sw-status" class="status-bar">Service Worker: инициализация...</div>
+
+    <div class="grid">
+      <section class="panel">
+        <h2>Новости (Network-First)</h2>
+        <div id="news-meta" class="meta">Время ответа сервера: —</div>
+        <div id="news-list">Загрузка...</div>
+      </section>
+
+      <section class="panel">
+        <h2>Советы (Stale-While-Revalidate)</h2>
+        <div id="tips-meta" class="meta">Время обновления на сервере: —</div>
+        <div id="tips-list">Загрузка...</div>
+      </section>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

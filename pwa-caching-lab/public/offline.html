@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Нет подключения — DevPulse</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#1f1f1f" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/icons/icon-192.png" />
+</head>
+<body>
+  <div class="offline-card">
+    <h1>Вы офлайн</h1>
+    <p class="subtitle">
+      Не удалось загрузить запрошенную страницу, так как нет подключения к сети.
+    </p>
+    <div class="actions">
+      <button id="retry-btn" type="button" onclick="window.location.reload()">Попробовать снова</button>
+      <a class="btn-link" href="/">На главную</a>
+    </div>
+  </div>
+</body>
+</html>
